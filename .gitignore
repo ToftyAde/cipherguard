@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated at runtime
+cipherguard/app/outputs/
+cipherguard/app/assets/keys/
+cipherguard/app/logs/
+
+# OS
+.DS_Store
+Thumbs.db

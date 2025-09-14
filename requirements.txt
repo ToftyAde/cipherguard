@@ -1,0 +1,2 @@
+# Tkinter is built-in on Windows; on Linux install python3-tk via OS package manager
+# Pure stdlib otherwise; matplotlib NOT required for this minimal build

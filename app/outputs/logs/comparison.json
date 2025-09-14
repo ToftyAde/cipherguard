@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "name": "RSA keygen (recipient)",
+      "rc": 0,
+      "ms": 90
+    },
+    {
+      "name": "RSA keygen (signer)",
+      "rc": 0,
+      "ms": 78
+    },
+    {
+      "name": "RSA-2048 encrypt 1KB",
+      "rc": 1,
+      "ms": 35
+    },
+    {
+      "name": "RSA-2048 decrypt 1KB",
+      "rc": 1,
+      "ms": 30
+    },
+    {
+      "name": "AES-256-GCM encrypt 10MB",
+      "rc": 1,
+      "ms": 37
+    },
+    {
+      "name": "AES-256-GCM decrypt 10MB",
+      "rc": 1,
+      "ms": 33
+    },
+    {
+      "name": "RSA-2048 sign 1KB",
+      "rc": 0,
+      "ms": 46
+    },
+    {
+      "name": "RSA-2048 verify 1KB",
+      "rc": 0,
+      "ms": 37
+    }
+  ],
+  "conclusion": "For streaming channels, **VPN/TLS-style hybrid** (PKE just at handshake, then AES for bulk)\nis far faster than using public-key operations for every byte. **Digital signatures** serve a\ndifferent goal (authenticity & non-repudiation for files/messages). Use TLS for confidential\nchannels, and signatures for tamper-proof documents/releases."
+}
